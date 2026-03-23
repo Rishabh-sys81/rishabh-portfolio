@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rishabh Srivastava | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #020617);
+      color: #e2e8f0;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      background: linear-gradient(90deg, #38bdf8, #6366f1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    header p {
+      margin-top: 10px;
+      color: #94a3b8;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      background: rgba(2, 6, 23, 0.8);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      padding: 15px;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #38bdf8;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #6366f1;
+    }
+
+    section {
+      padding: 60px 10%;
+      animation: fadeUp 1s ease;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    .card {
+      background: rgba(30, 41, 59, 0.6);
+      backdrop-filter: blur(10px);
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    ul { margin-left: 20px; }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+      margin-top: 40px;
+    }
+
+    a { color: #38bdf8; }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      section { padding: 40px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Rishabh Srivastava</h1>
+  <p>Full Stack Developer | Java | Python | ML Enthusiast</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>Highly motivated full-stack developer skilled in modern web technologies, passionate about building scalable and efficient applications.</p>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="card">
+    <p><strong>B.Tech IT</strong> - Pranveer Singh Institute of Technology (2022 - Present)</p>
+    <p>GPA: 7.09</p>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="card">
+    <p><strong>Web Development Intern</strong></p>
+    <p>Brainwave Matrix Solutions</p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="card">
+    <h3>Digital Locker</h3>
+    <p>Spring Boot + Firebase based secure system</p>
+  </div>
+
+  <div class="card">
+    <h3>Vehicle Parking System</h3>
+    <p>AI + OpenCV real-time tracking</p>
+  </div>
+
+  <div class="card">
+    <h3>Fearless Foodie</h3>
+    <p>ML-based recommendation system</p>
+  </div>
+
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card">
+    <p>Java | Python | SQL | React | Node.js | Firebase</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: rishabhsrivastava521@gmail.com</p>
+    <p>GitHub: <a href="https://github.com/Rishabh-sys81">Rishabh-sys81</a></p>
+    <p>LinkedIn: <a href="https://linkedin.com/in/rishabh-srivastava-a0a03827a/">Profile</a></p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Rishabh Srivastava</p>
+</footer>
+
+</body>
+</html>
